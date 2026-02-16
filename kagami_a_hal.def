@@ -1,0 +1,36 @@
+[Info]
+name = "Shinnosuke Kagami"
+displayname = "Kagami-S.Hyp"
+versiondate = 03,08,2014
+mugenversion = 04,14,2002
+author = "HAL"
+pal.defaults = 1,2,3,4,5,6
+
+; Files for the player
+[Files]
+cmd      = A_Kagami.cmd
+cns      = A_Kagami_01.cns
+st       = A_Kagami_01.cns
+st0      = A_Kagami_02.cns
+st1      = A_Kagami_03.cns
+st2      = A_Kagami_04.cns
+st3      = A_Kagami_05.cns
+st4      = A_Kagami_06.cns
+st5      = A_Kagami_-2-3.cns
+st6      = A_Kagami_Config.cns
+stcommon = A_Kagami_Common.cns
+sprite   = A_Kagami.sff
+anim     = A_Kagami.air
+sound    = A_Kagami.snd
+pal1     = Act/A_Kagami00.act
+pal2     = Act/A_Kagami01.act
+pal3     = Act/A_Kagami02.act
+pal4     = Act/A_Kagami00.act
+pal5     = Act/A_Kagami01.act
+pal6     = Act/A_Kagami02.act
+pal7     = Act/A_Kagami00.act
+pal8     = Act/A_Kagami01.act
+pal9     = Act/A_Kagami02.act
+pal10    = Act/A_Kagami00.act
+pal11    = Act/A_Kagami01.act
+pal12    = Act/A_Kagami02.act

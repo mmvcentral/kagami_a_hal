@@ -1,0 +1,111 @@
+● Button Layout
+══════════════════════════════════════════════════════════════════════════════
+a    Light attack
+b    Strong attack
+c    Unused
+x    Kick
+y    Parry
+z    Unused
+
+● Move List
+══════════════════════════════════════════════════════════════════════════════
+※ All commands shown for right-facing.
+
+− Normal Attacks (Ground) −
+Struggling of the Dead          a
+Struggling of the Dead          a (hold a for Technique only)
+Burning Fist・Blue Flame        ←+a
+Judgment of Earth               ↓+a
+Confession of the Dead          b
+Regret of the Dead              →+b
+Judgment of Hell                ↓+b
+Contempt for Hypocrisy          x
+Confession of the Sinner        →+x
+Mockery of Hypocrisy            ↓+x     ※ Same as 6C (above)
+Regret of the Sinner            ＼+x     ※ Same as 6C (above)
+
+− Normal Attacks (Air) −
+Judgment of Sky                 a
+Judgment of Heaven              b
+Burning Leg・Heat Wave          x
+
+− Throws & Special −
+End of Life                     y       ※ Standing parry; add forward for super parry
+Beginning of Death              ↓+y      ※ Crouching parry; add forward for super parry
+Creation                         (after parry) y   ※ Parry-only
+Burning Fist・Explosion         →+b or ←+b   ※ Close range only
+Creation                         b+x     ※ Mid; crouch guard → stagger
+Burning Fist・Disaster          ＼+b     ※ Opponent down only
+
+− Special Moves (奥義) −
+Burning Leg・Descending Flame   (air) ↓+x
+Hell's劫火 (Hellfire)           ↓＼→+a or b
+Wings to the Netherworld        →↓＼+a or b   ※昇華対応 (Sublimation cancel)
+Guidance to the Underworld      ↓／←+a or b
+Fool's Lament                   →＼↓／←+x     ※ Command throw
+Deceptive Mirror               ←／↓＼→+x     ※ Projectile reflection
+
+− Super (超奥義) −
+Judgment of the Negative       (air) ←／↓＼→+ab   ※ 1 gauge or life ≤1/4
+Baptism of the Negative        →←／↓＼→+ab       ※ Unblockable; ground only
+
+− Potential (潜在奥義) −
+Azure Raptor                    ↓／←／→+b       ※ Power only; life ≤1/4 + 1 gauge
+
+− Rage Mode (乱舞奥義) −
+Chain of the Negative          ↓↓+ab           ※ Technique only; life ≤1/4 + 1 gauge
+
+● Basic Combos
+══════════════════════════════════════════════════════════════════════════════
+[Power Sword Type]
+[No location limit]
+・4A×2〜3→Wings to the Netherworld(strong)→Judgment of the Negative−pursuit
+  Basic combo. Judgment needs slight delay to connect.
+・JB−5B→Hell's劫火(strong)−pursuit
+  No-gauge combo when JB hits.
+・JB−5B→Fool's Lament→Wings to the Netherworld(strong)→Judgment of the Negative−pursuit
+  Wings may whiff but combo still works.
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−Hell's劫火(light)−pursuit
+  Uses Fool cancel. Fool's Lament is command throw.
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−(dash)−Wings to the Netherworld(strong)→Judgment−pursuit
+  Fool cancel. Strict for non-corner.
+・5B(5C)→Fool's Lament(whiff)−5A→Hell's劫火(light)−pursuit
+  When slightly spaced. Low priority.
+
+[Screen edge only]
+・Fool's Lament→Guidance to the Underworld−pursuit
+  Guidance hits light or strong; strong whiffs near edge.
+・Fool's Lament→Azure Raptor→Wings to the Netherworld(strong)→Judgment−pursuit
+  12-hit combo when Azure lands near edge.
+
+[Opponent at screen edge]
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−(jump)−Burning Leg・Descending Flame→Wings→Judgment−pursuit
+  Fool cancel. 10-hit combo. Omit Burning Leg for stability.
+
+[Technique Sword Type]
+[No location limit]
+・4A→5A→AA→5B(2B)→Hell's劫火(strong)−pursuit
+  Use 2B instead of 5B if opponent is far.
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−Hell's劫火(light)−pursuit
+  Same as Power.
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−(dash)−Wings to the Netherworld(strong)−pursuit
+  Slightly higher damage than above.
+
+[Screen edge only]
+・Fool's Lament→Guidance to the Underworld−pursuit
+
+[Opponent at screen edge]
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−(jump)−Burning Leg・Descending Flame→Wings−pursuit
+  Same as Power without Sublimation.
+・JB−5B→Fool's Lament→Fool's Lament(whiff)−(jump)−Judgment of the Negative−pursuit
+  Higher damage when gauge available.
+
+[Rage Mode]
+・(Rage start)−6B×4−(jump)−JB×3−Consecutive Slash〜
+  For tall opponents when stun is possible. Full hit = guaranteed stun.
+・(Rage start)−Hell's劫火(strong)×7→Fool's Lament〜
+  Stable regardless of position or opponent height.
+
+[Other]
+・[4A→5A→6B]×∞
+  Infinite. 4A links after 6B with 1F timing. High damage; not required.
